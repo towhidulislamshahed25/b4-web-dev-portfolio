@@ -31,23 +31,6 @@ This project was built using:
 
 ---
 
-## 📂 Project Structure
-
-```text
-b4-web-dev-portfolio/
-│
-├── images/
-│   └── Project images and visual assets
-│
-├── styles/
-│   └── CSS files
-│
-├── index.html
-└── README.md
-```
-
----
-
 ## ✨ Features
 
 * Responsive portfolio website
@@ -91,7 +74,11 @@ Screenshots of the project will be added here.
 
 ### Desktop View
 
-![Portfolio Preview](./images/project-preview.png)
+<img width="1885" height="760" alt="image" src="https://github.com/user-attachments/assets/1b3e7849-48a6-435e-8b38-3e1106a79ab3" />
+<img width="1685" height="727" alt="image" src="https://github.com/user-attachments/assets/7589ce34-7d58-4747-a66d-f6534a0dc717" />
+<img width="1870" height="500" alt="image" src="https://github.com/user-attachments/assets/46230bb6-8a12-4abc-8e06-9ee0fed2c6b5" />
+
+
 
 > Add your project screenshot inside the `images` folder and update the filename if necessary.
 
